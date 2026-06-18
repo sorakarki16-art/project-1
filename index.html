@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="StudyHub Nepal — Free study notes, guides, and resources for Nepali students.">
+  <title>StudyHub Nepal | Home</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Fixed Navigation Bar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">
+        <i class="fas fa-graduation-cap"></i>
+        <span>StudyHub <strong>Nepal</strong></span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html" class="nav-link active"><i class="fas fa-home"></i> Home</a>
+        <a href="about.html" class="nav-link"><i class="fas fa-info-circle"></i> About</a>
+        <a href="contact.html" class="nav-link"><i class="fas fa-envelope"></i> Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+          <i class="fas fa-moon"></i>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <span class="hero-badge"><i class="fas fa-star"></i> Nepal's #1 Study Platform</span>
+        <h1>Learn Smarter with <span class="text-gradient">StudyHub Nepal</span></h1>
+        <p class="hero-text">Access free, curated study notes for SEE, +2, Bachelor's, and competitive exams — built by students, for students across Nepal.</p>
+        <div class="hero-buttons">
+          <a href="#notes" class="btn btn-primary"><i class="fas fa-book-open"></i> Browse Notes</a>
+          <a href="about.html" class="btn btn-outline"><i class="fas fa-users"></i> Our Mission</a>
+        </div>
+      </div>
+      <div class="hero-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+      </div>
+    </section>
+
+    <!-- Search Section -->
+    <section class="search-section" id="search">
+      <div class="container">
+        <div class="section-header">
+          <h2><i class="fas fa-search"></i> Find Study Materials</h2>
+          <p>Search by subject, level, or keyword to discover notes instantly.</p>
+        </div>
+        <div class="search-box">
+          <i class="fas fa-search search-icon"></i>
+          <input type="text" id="searchInput" placeholder="Search notes... e.g. Physics, SEE, Calculus" autocomplete="off">
+          <button class="btn btn-primary" id="searchBtn">Search</button>
+        </div>
+        <div class="search-filters">
+          <button class="filter-chip active" data-filter="all">All</button>
+          <button class="filter-chip" data-filter="see">SEE</button>
+          <button class="filter-chip" data-filter="plus2">+2</button>
+          <button class="filter-chip" data-filter="bachelor">Bachelor</button>
+          <button class="filter-chip" data-filter="entrance">Entrance</button>
+        </div>
+        <p class="search-results-info" id="searchResultsInfo"></p>
+      </div>
+    </section>
+
+    <!-- Featured Study Notes -->
+    <section class="notes-section" id="notes">
+      <div class="container">
+        <div class="section-header">
+          <h2><i class="fas fa-bookmark"></i> Featured Study Notes</h2>
+          <p>Hand-picked resources to help you excel in your exams.</p>
+        </div>
+        <div class="notes-grid" id="notesGrid">
+          <!-- Cards populated by JavaScript -->
+        </div>
+        <p class="no-results hidden" id="noResults">
+          <i class="fas fa-folder-open"></i> No notes match your search. Try a different keyword.
+        </p>
+      </div>
+    </section>
+
+    <!-- Statistics Section -->
+    <section class="stats-section" id="stats">
+      <div class="container">
+        <div class="stats-grid">
+          <div class="stat-card" data-target="12500">
+            <i class="fas fa-file-alt"></i>
+            <h3 class="stat-number">0</h3>
+            <p>Study Notes</p>
+          </div>
+          <div class="stat-card" data-target="8500">
+            <i class="fas fa-user-graduate"></i>
+            <h3 class="stat-number">0</h3>
+            <p>Active Students</p>
+          </div>
+          <div class="stat-card" data-target="45">
+            <i class="fas fa-chalkboard-teacher"></i>
+            <h3 class="stat-number">0</h3>
+            <p>Contributors</p>
+          </div>
+          <div class="stat-card" data-target="77">
+            <i class="fas fa-map-marker-alt"></i>
+            <h3 class="stat-number">0</h3>
+            <p>Districts Reached</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">
+          <i class="fas fa-graduation-cap"></i>
+          <span>StudyHub <strong>Nepal</strong></span>
+        </a>
+        <p>Empowering Nepali students with free, quality educational resources since 2022.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+          <li><a href="about.html"><i class="fas fa-chevron-right"></i> About Us</a></li>
+          <li><a href="contact.html"><i class="fas fa-chevron-right"></i> Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Subjects</h4>
+        <ul>
+          <li><a href="#notes"><i class="fas fa-chevron-right"></i> Science</a></li>
+          <li><a href="#notes"><i class="fas fa-chevron-right"></i> Mathematics</a></li>
+          <li><a href="#notes"><i class="fas fa-chevron-right"></i> English</a></li>
+          <li><a href="#notes"><i class="fas fa-chevron-right"></i> Social Studies</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <h4>Contact</h4>
+        <p><i class="fas fa-map-marker-alt"></i> Kathmandu, Nepal</p>
+        <p><i class="fas fa-envelope"></i> info@studyhubnepal.com</p>
+        <p><i class="fas fa-phone"></i> +977 9800000000</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2026 StudyHub Nepal. All rights reserved. Made with <i class="fas fa-heart"></i> in Nepal.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

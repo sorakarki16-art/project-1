@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact StudyHub Nepal — Get in touch with our team.">
+  <title>StudyHub Nepal | Contact</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Fixed Navigation Bar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">
+        <i class="fas fa-graduation-cap"></i>
+        <span>StudyHub <strong>Nepal</strong></span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html" class="nav-link"><i class="fas fa-home"></i> Home</a>
+        <a href="about.html" class="nav-link"><i class="fas fa-info-circle"></i> About</a>
+        <a href="contact.html" class="nav-link active"><i class="fas fa-envelope"></i> Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+          <i class="fas fa-moon"></i>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Page Banner -->
+    <section class="page-banner">
+      <div class="container">
+        <h1><i class="fas fa-envelope"></i> Contact Us</h1>
+        <p>Have questions, feedback, or want to contribute? We'd love to hear from you.</p>
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span>/</span>
+          <span>Contact</span>
+        </nav>
+      </div>
+    </section>
+
+    <!-- Contact Info Cards -->
+    <section class="contact-info-section">
+      <div class="container contact-info-grid">
+        <article class="contact-info-card">
+          <div class="contact-info-icon"><i class="fas fa-map-marker-alt"></i></div>
+          <h3>Visit Us</h3>
+          <p>Thamel, Kathmandu 44600<br>Nepal</p>
+        </article>
+        <article class="contact-info-card">
+          <div class="contact-info-icon"><i class="fas fa-envelope"></i></div>
+          <h3>Email Us</h3>
+          <p>info@studyhubnepal.com<br>support@studyhubnepal.com</p>
+        </article>
+        <article class="contact-info-card">
+          <div class="contact-info-icon"><i class="fas fa-phone-alt"></i></div>
+          <h3>Call Us</h3>
+          <p>+977 9800000000<br>+977 9700000000</p>
+        </article>
+        <article class="contact-info-card">
+          <div class="contact-info-icon"><i class="fas fa-clock"></i></div>
+          <h3>Office Hours</h3>
+          <p>Sun – Fri: 9:00 AM – 6:00 PM<br>Saturday: Closed</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact Form & Map -->
+    <section class="contact-main-section">
+      <div class="container contact-main-grid">
+        <!-- Contact Form -->
+        <div class="contact-form-wrapper">
+          <h2><i class="fas fa-paper-plane"></i> Send a Message</h2>
+          <p>Fill out the form below and we'll get back to you within 24 hours.</p>
+
+          <form id="contactForm" novalidate>
+            <div class="form-group">
+              <label for="fullName"><i class="fas fa-user"></i> Full Name</label>
+              <input type="text" id="fullName" name="fullName" placeholder="Enter your full name" required>
+              <span class="error-message" id="fullNameError"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="email"><i class="fas fa-envelope"></i> Email Address</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" required>
+              <span class="error-message" id="emailError"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="phone"><i class="fas fa-phone"></i> Phone Number</label>
+              <input type="tel" id="phone" name="phone" placeholder="+977 98XXXXXXXX">
+              <span class="error-message" id="phoneError"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="subject"><i class="fas fa-tag"></i> Subject</label>
+              <select id="subject" name="subject" required>
+                <option value="">Select a subject</option>
+                <option value="general">General Inquiry</option>
+                <option value="contribute">Contribute Notes</option>
+                <option value="feedback">Feedback</option>
+                <option value="technical">Technical Support</option>
+                <option value="partnership">Partnership</option>
+              </select>
+              <span class="error-message" id="subjectError"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="message"><i class="fas fa-comment-alt"></i> Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+              <span class="error-message" id="messageError"></span>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-block">
+              <i class="fas fa-paper-plane"></i> Send Message
+            </button>
+          </form>
+
+          <div class="form-success hidden" id="formSuccess">
+            <i class="fas fa-check-circle"></i>
+            <h3>Message Sent Successfully!</h3>
+            <p>Thank you for reaching out. We'll respond to your email shortly.</p>
+          </div>
+        </div>
+
+        <!-- Map Placeholder -->
+        <div class="map-wrapper">
+          <h2><i class="fas fa-map"></i> Find Us on Map</h2>
+          <div class="map-placeholder" id="mapPlaceholder">
+            <div class="map-overlay">
+              <i class="fas fa-map-marked-alt"></i>
+              <p>StudyHub Nepal Office</p>
+              <span>Thamel, Kathmandu, Nepal</span>
+            </div>
+            <!-- Embedded map placeholder using iframe to OpenStreetMap -->
+            <iframe
+              title="StudyHub Nepal Location Map"
+              src="https://www.openstreetmap.org/export/embed.html?bbox=85.3100%2C27.7150%2C85.3200%2C27.7200&layer=mapnik&marker=27.7172%2C85.3150"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+          <div class="map-note">
+            <i class="fas fa-info-circle"></i>
+            <p class="justified">Our office is located in the heart of Thamel, Kathmandu — easily accessible by public transport.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">
+          <i class="fas fa-graduation-cap"></i>
+          <span>StudyHub <strong>Nepal</strong></span>
+        </a>
+        <p>Empowering Nepali students with free, quality educational resources since 2022.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+          <li><a href="about.html"><i class="fas fa-chevron-right"></i> About Us</a></li>
+          <li><a href="contact.html"><i class="fas fa-chevron-right"></i> Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Subjects</h4>
+        <ul>
+          <li><a href="index.html#notes"><i class="fas fa-chevron-right"></i> Science</a></li>
+          <li><a href="index.html#notes"><i class="fas fa-chevron-right"></i> Mathematics</a></li>
+          <li><a href="index.html#notes"><i class="fas fa-chevron-right"></i> English</a></li>
+          <li><a href="index.html#notes"><i class="fas fa-chevron-right"></i> Social Studies</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <h4>Contact</h4>
+        <p><i class="fas fa-map-marker-alt"></i> Kathmandu, Nepal</p>
+        <p><i class="fas fa-envelope"></i> info@studyhubnepal.com</p>
+        <p><i class="fas fa-phone"></i> +977 9800000000</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2026 StudyHub Nepal. All rights reserved. Made with <i class="fas fa-heart"></i> in Nepal.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
